@@ -37,7 +37,7 @@ You open a PR → Claude scores your pitch → Community reviews → PR merged �
 **Cash:** $21,873.09  
 **Total P&L:** +$694.41 (+6.4%)  
 **Positions:** 13  
-*Last updated: 2026-12-12T10:57:23.187509+00:00*
+*Last updated: 2026-12-13T09:03:05.580415+00:00*
 
 ### Pending Orders
 
@@ -64,7 +64,7 @@ You open a PR → Claude scores your pitch → Community reviews → PR merged �
 | # | Contributor | Trades | Win Rate | Total P&L | Avg AI Score |
 |---|-------------|--------|----------|-----------|--------------|
 | 1 | @sudharshan-nn | 1 | 100% | +$694.80 | 78 |
-| 2 | @nivychu | 1 | 0% | $-81.03 | 78 |
+| 2 | @nivychu | 1 | 0% | $-79.30 | 78 |
 
 <!-- LEADERBOARD_END -->
 
